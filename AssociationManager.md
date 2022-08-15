@@ -1,0 +1,37 @@
+### Status &#x1F7E1;
+
+## Description
+* top level entity embracing all the softball "world" inside the game.
+* implemented as singleton to be referenced throughout the whole app
+
+## Attributes
+* &#x1F7E2; `year` - season, that is currently being played (initially Constants.START_YEAR)
+* &#x1F7E2; `currentDate` - in-game date
+* &#x1F7E2; `viewDate` - GUI browser date (user may navigate both to past and future)
+* &#x1F7E2; `managedLeagues` - hash map of leagues managed throughout the association history
+* &#x1F7E2; `registeredClubs` - hash map of all clubs ever registed in association
+* &#x1F7E2; `registeredPlayers` - hash map of all players ever registered in association
+* &#x1F534; `playerClub` - shortcut to club controlled by human player
+* &#x1F7E2; `playerLeague` - shortcut to league being played by player's team
+* &#x1F7E2; `playerTeam` - shortcut to team controlled by player
+
+## Methods
+* &#x1F535; `getLeagues` - get list of leagues for given year
+* &#x1F7E1; `createNewLeague` - register new league into current year // full impl waiting for "league levels"
+* &#x1F535; `getClubs` - get list of clubs (active only or all)
+* &#x1F535; `getClubById` - find club by ID
+* &#x1F7E1; `registerClub` - register new club // full impl waiting for "active" flags
+* &#x1F7E1; `retireClub` - set "inactive" flag to given club // full impl waiting for "active" flags
+* &#x1F534; Renew club registration for next year (club ID, year) // possible duplicate with "registerClub"
+* &#x1F534; Get list of players
+* &#x1F534; Register new player (player info)
+* &#x1F534; Renew player registration for next year (player ID, year)
+* &#x1F7E1; `nextSeason` - expire all active registrations + advance to next year // full impl waiting for "active" flags
+* &#x1F534; Register team into league (league ID, team ID)
+* TODO cover rest of methods
+
+## TODOs
+* &#x1F534; Allow filtering of club and player list
+* &#x1F534; Extract logical subdomains into separate "managers" (e.g. for clubs or date handling)
+* &#x1F534; Remove "playerLeague" and "playerTeam" because the concept doesn't make sense in multi-league system
+* &#x1F534; Club registration should cost money
