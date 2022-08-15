@@ -26,10 +26,20 @@
 * &#x1F7E1; `registerPlayer` - register new player // full impl waiting for "active" flags
 * &#x1F7E1; `nextSeason` - expire all active registrations + advance to next year // full impl waiting for "active" flags
 * &#x1F534; Register team into league (league ID, team ID)
-* TODO cover rest of methods
+* &#x1F535; `prevViewDay` - set viewind date to -1 day
+* &#x1F535; `nextViewDay` - set viewind date to +1 day
+* &#x1F535; `adjustViewDay` - set viewing date to desired value
+* &#x1F535; `nextDay` - auto-sim all unfinished matches (if confirmed) and advances the world one day ahead
+* &#x1F7E1; `getTodayMatchForPlayer` - list of matches playable by player // only implemented for player's league
+* &#x1F7E1; `getTodayMatches` - list of all today games // only implemented for player's league
+* &#x1F7E1; `getRoundMatches` - list of all games in given round // only implemented for player's league
+* &#x1F7E1; `isDayFinished` - check if all games for today are finished // only implemented for player's league
+* &#x1F535; `isTodayMatch` - check if given match is to be played "today"
 
 ## TODOs
 * &#x1F534; Allow filtering of club and player list
 * &#x1F534; Extract logical subdomains into separate "managers" (e.g. for clubs or date handling)
 * &#x1F534; Remove "playerLeague" and "playerTeam" because the concept doesn't make sense in multi-league system
+* &#x1F534; Adjust methods to support multi-league system
+* &#x1F534; Move getTodayMatches and getRoundMatches to League-level
 * &#x1F534; Club registration should cost money
