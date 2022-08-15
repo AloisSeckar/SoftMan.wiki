@@ -2,6 +2,9 @@ Welcome to the SoftMan wiki!
 
 This wiki is currently used mainly for tracking down core concepts + implementation progress
 
+### Contents
+* [Logical Structure](Logical-Structure)
+
 ### Progress markup used
 &#x1F7E2; feature fully completed
 
