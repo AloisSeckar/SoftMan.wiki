@@ -17,15 +17,13 @@
 
 ## Methods
 * &#x1F535; `getLeagues` - get list of leagues for given year
-* &#x1F7E1; `createNewLeague` - register new league into current year // full impl waiting for "league levels"
+* &#x1F7E1; `createNewLeague` - register new league into current year
 * &#x1F535; `getClubs` - get list of clubs (active only or all)
 * &#x1F535; `getClubById` - find club by ID
 * &#x1F7E1; `registerClub` - register new club // full impl waiting for "active" flags
-* &#x1F7E1; `retireClub` - set "inactive" flag to given club // full impl waiting for "active" flags
-* &#x1F534; Renew club registration for next year (club ID, year) // possible duplicate with "registerClub"
-* &#x1F534; Get list of players
-* &#x1F534; Register new player (player info)
-* &#x1F534; Renew player registration for next year (player ID, year)
+* &#x1F535; `getPlayers` - get list of player (active only or all)
+* &#x1F535; `getPlayerById` - find player by ID
+* &#x1F7E1; `registerPlayer` - register new player // full impl waiting for "active" flags
 * &#x1F7E1; `nextSeason` - expire all active registrations + advance to next year // full impl waiting for "active" flags
 * &#x1F534; Register team into league (league ID, team ID)
 * TODO cover rest of methods
