@@ -17,7 +17,7 @@
 
 ## Methods
 * &#x1F535; `getLeagues` - get list of leagues for given year
-* &#x1F7E1; `createNewLeague` - register new league into current year
+* &#x1F535; `createNewLeague` - register new league into current year
 * &#x1F535; `getClubs` - get list of clubs (active only or all)
 * &#x1F535; `getClubById` - find club by ID
 * &#x1F7E1; `registerClub` - register new club // full impl waiting for "active" flags
@@ -30,16 +30,15 @@
 * &#x1F535; `nextViewDay` - set viewind date to +1 day
 * &#x1F535; `adjustViewDay` - set viewing date to desired value
 * &#x1F535; `nextDay` - auto-sim all unfinished matches (if confirmed) and advances the world one day ahead
-* &#x1F7E1; `getTodayMatchForPlayer` - list of matches playable by player // only implemented for player's league
-* &#x1F7E1; `getTodayMatches` - list of all today games // only implemented for player's league
-* &#x1F7E1; `getRoundMatches` - list of all games in given round // only implemented for player's league
-* &#x1F7E1; `isDayFinished` - check if all games for today are finished // only implemented for player's league
+* &#x1F535; `getTodayMatchesForPlayer` - list of matches playable by player
+* &#x1F535; `getTodayMatches` - list of all today games in all leagues
+* &#x1F535; `getRoundMatches` - list of all games in given round
+* &#x1F535; `isDayFinished` - check if all games scheduled for today are finished
 * &#x1F535; `isTodayMatch` - check if given match is to be played "today"
 
 ## TODOs
 * &#x1F534; Allow filtering of club and player list
 * &#x1F534; Extract logical subdomains into separate "managers" (e.g. for clubs or date handling)
 * &#x1F534; Remove "playerLeague" and "playerTeam" because the concept doesn't make sense in multi-league system
-* &#x1F534; Adjust methods to support multi-league system
-* &#x1F534; Move getTodayMatches and getRoundMatches to League-level
+* &#x1F534; Adjust getTodayMatchesForPlayer, getTodayMatches and getRoundMatches to count with different leagues
 * &#x1F534; Club registration should cost money
