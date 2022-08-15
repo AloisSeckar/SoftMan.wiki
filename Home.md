@@ -1,0 +1,12 @@
+Welcome to the SoftMan wiki!
+
+This wiki is currently used mainly for tracking down core concepts + implementation progress
+
+### Progress markup used
+&#x1F7E2; feature fully completed
+
+&#x1F535; implemented, but not covered with tests yet (methods)
+
+&#x1F7E1; partly implemented
+
+&#x1F534; to be implemented
