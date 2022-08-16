@@ -5,9 +5,7 @@
 * implemented as singleton to be referenced throughout the whole app
 
 ## Attributes
-* &#x1F7E2; `year` - season, that is currently being played (initially Constants.START_YEAR)
-* &#x1F7E2; `currentDate` - in-game date
-* &#x1F7E2; `viewDate` - GUI browser date (user may navigate both to past and future)
+* &#x1F7E2; `clock` - manager for working with dates (see [ClockManager](ClockManager))
 * &#x1F7E2; `managedLeagues` - hash map of leagues managed throughout the association history
 * &#x1F7E2; `registeredClubs` - hash map of all clubs ever registed in association
 * &#x1F7E2; `registeredPlayers` - hash map of all players ever registered in association
@@ -26,18 +24,14 @@
 * &#x1F7E1; `registerPlayer` - register new player // full impl waiting for "active" flags
 * &#x1F7E1; `nextSeason` - expire all active registrations + advance to next year // full impl waiting for "active" flags
 * &#x1F534; Register team into league (league ID, team ID)
-* &#x1F535; `prevViewDay` - set viewind date to -1 day
-* &#x1F535; `nextViewDay` - set viewind date to +1 day
-* &#x1F535; `adjustViewDay` - set viewing date to desired value
-* &#x1F535; `nextDay` - auto-sim all unfinished matches (if confirmed) and advances the world one day ahead
 * &#x1F535; `getTodayMatchesForPlayer` - hashmap of matches playable by player in respective leagues
 * &#x1F535; `getTodayMatches` - hashmap of all today games in respective leagues
 * &#x1F535; `getRoundMatches` - list of all games in given legue and round
-* &#x1F535; `isDayFinished` - check if all games scheduled for today are finished
+* &#x1F535; `nextDay` - auto-sim all unfinished matches (if confirmed) and advances the world one day ahead
 * &#x1F535; `isTodayMatch` - check if given match is to be played "today"
 
 ## TODOs
 * &#x1F534; Allow filtering of club and player list
-* &#x1F534; Extract logical subdomains into separate "managers" (e.g. for clubs or date handling)
+* &#x1F534; Extract logical subdomains into separate "managers" (for clubs, players, etc.)
 * &#x1F534; Remove "playerLeague" and "playerTeam" because the concept doesn't make sense in multi-league system
 * &#x1F534; Club registration should cost money
