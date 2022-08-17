@@ -15,8 +15,8 @@
 * &#x1F7E2; `getClubInfo`
 * &#x1F7E2; `getPlayers`
 * &#x1F7E2; `getTeams`
-* &#x1F7E1; `isActive` - club has valid registration for current year // TODO impl
-* TODO cover rest of methods
+* &#x1F535; `isActive` - club has valid registration for current season
+* &#x1F535; `register` - register club for current season
 
 ## TODOs
 * &#x1F534; Change playerList data type from "PlayerInfo" to "Player" (after introducing type)
