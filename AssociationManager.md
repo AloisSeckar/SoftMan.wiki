@@ -18,11 +18,10 @@
 * &#x1F535; `createNewLeague` - register new league into current year
 * &#x1F535; `getClubs` - get list of clubs (active only or all)
 * &#x1F535; `getClubById` - find club by ID
-* &#x1F7E1; `registerClub` - register new club // full impl waiting for "active" flags
+* &#x1F7E1; `registerClub` - register new club or renew club registration for current season
 * &#x1F535; `getPlayers` - get list of player (active only or all)
 * &#x1F535; `getPlayerById` - find player by ID
-* &#x1F7E1; `registerPlayer` - register new player // full impl waiting for "active" flags
-* &#x1F7E1; `nextSeason` - expire all active registrations + advance to next year // full impl waiting for "active" flags
+* &#x1F7E1; `registerPlayer` - register new player or renew player registration for current season
 * &#x1F534; Register team into league (league ID, team ID)
 * &#x1F535; `getTodayMatchesForPlayer` - hashmap of matches playable by player in respective leagues
 * &#x1F535; `getTodayMatches` - hashmap of all today games in respective leagues
