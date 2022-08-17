@@ -20,3 +20,5 @@
 * &#x1F534; Get basic info
 * &#x1F7E2; Get age from birthdate
 * &#x1F7E2; Get attributes
+* &#x1F535; `isActive` - club has valid registration for current season
+* &#x1F535; `register` - register club for current season
