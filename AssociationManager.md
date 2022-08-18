@@ -5,10 +5,10 @@
 * implemented as singleton to be referenced throughout the whole app
 
 ## Attributes
-* &#x1F7E2; `clock` - manager for working with dates (see [ClockManager](ClockManager))
-* &#x1F7E2; `managedLeagues` - hash map of leagues managed throughout the association history
-* &#x1F7E2; `registeredClubs` - hash map of all clubs ever registed in association
-* &#x1F7E2; `registeredPlayers` - hash map of all players ever registered in association
+* &#x1F7E2; `clock` - manager for working with dates (see [ClockManager](wiki/interfaces::ClockManager))
+* &#x1F7E2; `managedLeagues` - hash map of leagues managed throughout the association history (see [League](wiki/core::League))
+* &#x1F7E2; `registeredClubs` - hash map of all clubs ever registed in association  (see [Club](wiki/core::Club))
+* &#x1F7E2; `registeredPlayers` - hash map of all players ever registered in associationr (see [Player](wiki/core::Player))
 * &#x1F7E2; `playerClub` - shortcut to club controlled by human player
 * &#x1F7E2; `playerLeague` - shortcut to league being played by player's team
 * &#x1F7E2; `playerTeam` - shortcut to team controlled by player
