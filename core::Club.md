@@ -2,12 +2,12 @@
 
 ## Description
 * local organizational unit 
-* implements [IDatabaseEntity](IDatabaseEntity)
+* implements [IDatabaseEntity](wiki/interfaces::IDatabaseEntity)
 
 ## Attributes
 * &#x1F7E2; `clubInfo` - basic info about the club (ID, name, city, stadium)
-* &#x1F7E1; `players` - hashmap of all registered players // data type needs to change
-* &#x1F7E2; `teams` - hashmap of teams participating in competitions
+* &#x1F7E1; `players` - hashmap of all registered players // data type needs to change (see [Player](wiki/core::Player))
+* &#x1F7E2; `teams` - hashmap of teams participating in competitions (see [Team](wiki/core::Team))
 
 ## Methods
 * &#x1F7E2; `getId` - get value of clubId (database table ID)
