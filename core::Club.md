@@ -6,7 +6,7 @@
 
 ## Attributes
 * &#x1F7E2; `clubInfo` - basic info about the club (ID, name, city, stadium)
-* &#x1F7E1; `players` - hashmap of all registered players (see [Player](wiki/core::Player))
+* &#x1F7E2; `players` - hashmap of all registered players (see [Player](wiki/core::Player))
 * &#x1F7E2; `teams` - hashmap of teams participating in competitions (see [Team](wiki/core::Team))
 
 ## Methods
