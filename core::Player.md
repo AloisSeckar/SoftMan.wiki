@@ -2,7 +2,7 @@
 
 ## Description
 * the actual player 
-* implements IDatabaseEntity
+* implements [IDatabaseEntity](wiki/interfaces::IDatabaseEntity)
 
 ## Attributes
 * &#x1F7E2; Name
