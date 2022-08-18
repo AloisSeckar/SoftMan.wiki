@@ -18,5 +18,5 @@ This wiki is currently used mainly for tracking down core concepts + implementat
 * &#x1F7E1; [AssociationManager](AssociationManager)
 
 `elrh.softman.logic.core`
-* &#x1F7E1; [Club](wiki/Core::Club)
-* &#x1F7E1; [Player](wiki/Core::Player)
+* &#x1F7E1; [Club](wiki/core::Club)
+* &#x1F7E1; [Player](wiki/core::Player)
