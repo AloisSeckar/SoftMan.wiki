@@ -24,4 +24,4 @@ This wiki is currently used mainly for tracking down core concepts + implementat
 * &#x1F7E1; [Team](wiki/core::Team)
 
 `elrh.softman.logic.managers`
-* &#x1F535; [ClockManager](wiki/managers::ClockManager)
+* &#x1F7E2; [ClockManager](wiki/managers::ClockManager)
