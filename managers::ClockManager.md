@@ -1,4 +1,4 @@
-### Status &#x1F535; 
+### Status &#x1F7E2; 
 
 ## Description
 * class for handling date-related operations
@@ -8,9 +8,9 @@
 * &#x1F7E2; `viewDate` - the day that the player is currently viewing (past, present or future)
 
 ## Methods
-* &#x1F535; `prevViewDay` - set viewing date to -1 day
-* &#x1F535; `nextViewDay` - set viewing date to +1 day
-* &#x1F535; `adjustViewDay` - set viewing date to desired value
-* &#x1F535; `plusDays` - add given amount of days to current date
-* &#x1F535; `getYear` - extract the year from current date
-* &#x1F535; `nextYear` - sets current date to 1.1. of next year
+* &#x1F7E2; `prevViewDay` - set viewing date to -1 day
+* &#x1F7E2; `nextViewDay` - set viewing date to +1 day
+* &#x1F7E2; `adjustViewDay` - set viewing date to desired value
+* &#x1F7E2; `plusDays` - add given amount of days to current date
+* &#x1F7E2; `getYear` - extract the year from current date
+* &#x1F7E2; `nextYear` - sets current date to 1.1. of next year
