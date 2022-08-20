@@ -17,6 +17,7 @@
 * &#x1F7E2; `getTeams`
 * &#x1F535; `isActive` - club has valid registration for current season
 * &#x1F535; `register` - register club for current season
+* &#x1F535; `registerPlayer` - register given player for current season
 
 ## TODOs
 * &#x1F534; Expand "stadium" from simple name to class with more attributes
