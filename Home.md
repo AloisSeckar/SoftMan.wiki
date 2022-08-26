@@ -15,7 +15,7 @@ This wiki is currently used mainly for tracking down core concepts + implementat
 
 #### Classes
 `elrh.softman.logic`
-* &#x1F7E1; [AssociationManager](AssociationManager)
+* &#x1F535; [AssociationManager](AssociationManager)
 
 `elrh.softman.logic.core`
 * &#x1F535; [Club](wiki/core::Club)
