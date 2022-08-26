@@ -12,15 +12,16 @@
 * &#x1F7E2; `registeredPlayers` - hash map of all players ever registered in associationr (see [Player](wiki/core::Player))
 
 ## Methods
-* &#x1F535; `getLeagues` - get list of leagues for given year
-* &#x1F535; `createNewLeague` - register new league into current year
-* &#x1F535; `registerTeamIntoLeague` - register given team into given league
-* &#x1F535; `getClubs` - get list of clubs (active only or all)
-* &#x1F535; `getClubById` - find club by ID
-* &#x1F535; `registerClub` - register new club or renew club registration for current season
-* &#x1F535; `getPlayers` - get list of player (active only or all)
-* &#x1F535; `getPlayerById` - find player by ID
-* &#x1F535; `registerPlayer` - register new player or renew player registration for current season
+* &#x1F7E2; `reset` - resets all data to default (used mainly for unit tests)
+* &#x1F7E2; `getLeagues` - get list of leagues for given year
+* &#x1F7E2; `createNewLeague` - register new league into current year
+* &#x1F7E2; `registerTeamIntoLeague` - register given team into given league
+* &#x1F7E2; `getClubs` - get list of clubs (active only or all)
+* &#x1F7E2; `getClubById` - find club by ID
+* &#x1F7E2; `registerClub` - register new club or renew club registration for current season
+* &#x1F7E2; `getPlayers` - get list of player (active only or all)
+* &#x1F7E2; `getPlayerById` - find player by ID
+* &#x1F7E2; `registerPlayer` - register new player or renew player registration for current season
 * &#x1F535; `getTodayMatchesForPlayer` - hashmap of matches playable by player in respective leagues
 * &#x1F535; `getTodayMatches` - hashmap of all today games in respective leagues
 * &#x1F535; `getRoundMatches` - list of all games in given legue and round
