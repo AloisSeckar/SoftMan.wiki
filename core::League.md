@@ -1,4 +1,4 @@
-### Status &#x1F535;
+### Status &#x1F7E2;
 
 ## Description
 * encapsulating participating teams and their matches for one season
@@ -14,10 +14,10 @@
 * &#x1F7E2; `getId` - get value of leagueId (database table ID)
 * &#x1F7E2; `getLeagueInfo` (lombok getter)
 * &#x1F7E2; `persist` - save values into database
-* &#x1F535; `registerTeam` - register team into league
-* &#x1F535; `scheduleMatches` - schedule all matches between registered teams
-* &#x1F535; `getMatchesForDay` - get all matches scheduled for given day
-* &#x1F535; `getMatchesForRound` - get all matches scheduled for given round
+* &#x1F7E2; `registerTeam` - register team into league
+* &#x1F7E2; `scheduleMatches` - schedule all matches between registered teams
+* &#x1F7E2; `getMatchesForDay` - get all matches scheduled for given day
+* &#x1F7E2; `getMatchesForRound` - get all matches scheduled for given round
 * &#x1F535; `saveMatch` - save given match into DB and include it into league standings
 
 ## TODOs
