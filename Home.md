@@ -19,7 +19,7 @@ This wiki is currently used mainly for tracking down core concepts + implementat
 
 `elrh.softman.logic.core`
 * &#x1F535; [Club](wiki/core::Club)
-* &#x1F7E1; [League](wiki/core::League)
+* &#x1F535; [League](wiki/core::League)
 * &#x1F7E1; [Player](wiki/core::Player)
 * &#x1F7E1; [Team](wiki/core::Team)
 
