@@ -14,6 +14,7 @@
 * &#x1F7E2; `getId` - get value of leagueId (database table ID)
 * &#x1F7E2; `getLeagueInfo` (lombok getter)
 * &#x1F7E2; `persist` - save values into database
+* &#x1F7E2; `getName` - proxy to `leagueInfo.leagueName` + `leagueInfo.leagueYear`
 * &#x1F7E2; `registerTeam` - register team into league
 * &#x1F7E2; `scheduleMatches` - schedule all matches between registered teams
 * &#x1F7E2; `getMatchesForDay` - get all matches scheduled for given day
