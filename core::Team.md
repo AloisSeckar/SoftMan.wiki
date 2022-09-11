@@ -16,6 +16,7 @@
 * &#x1F7E2; `getTeamInfo`
 * &#x1F7E2; `getName` - proxy to `teamInfo.clubInfo.name`
 * &#x1F7E2; `getLogo` - proxy to `teamInfo.clubInfo.logo`
+* &#x1F535; `getCurrentLeague` - reference to League team is currently participating or null, if none (see [League](wiki/core::League))
 * &#x1F7E2; `addPlayer` - add player into team (must meet gender and age criteria)
 * &#x1F7E1; `getBatter` - meant to be redesigned...
 * &#x1F7E1; `getFielder` - meant to be redesigned...
