@@ -22,9 +22,10 @@
 * &#x1F7E2; `getPlayers` - get list of player (active only or all)
 * &#x1F7E2; `getPlayerById` - find player by ID
 * &#x1F7E2; `registerPlayer` - register new player or renew player registration for current season
-* &#x1F535; `getTodayMatchesForPlayer` - hashmap of matches playable by player in respective leagues
-* &#x1F535; `getTodayMatches` - hashmap of all today games in respective leagues
-* &#x1F535; `getRoundMatches` - list of all games in given legue and round
+* &#x1F535; `getDailyMatches` - hashmap of all matches scheduled for current view date in respective leagues
+* &#x1F535; `getDailyMatchesForUser` - list of all matches scheduled for current view date for player-controlled teams
+* &#x1F535; `getDailyMatchesForLeague` - list of all matches scheduled for current view date for given league
+* &#x1F535; `getRoundMatchesForLeague` - list of all games scheduled in given legue for given round
 * &#x1F535; `nextDay` - auto-sim all unfinished matches (if confirmed) and advances the world one day ahead
 * &#x1F535; `isTodayMatch` - check if given match is to be played "today"
 
