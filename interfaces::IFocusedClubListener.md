@@ -5,4 +5,4 @@
 * implemented by UI components displaying club details and relative content
 
 ## Interface methods
-* `focusedClubChanged` - invoked by publisher (`UserManager` instance) after `focusedClub` change
+* `focusedClubChanged` - invoked by publisher (`UserManager` instance) after `focusedClub` update
