@@ -6,5 +6,5 @@
 * such class always contains at least one "XyzInfo" attribute - an object that holds the actual DB data
 
 ## Interface methods
-* getId - adapter to access database object ID (generated long)
-* persist - wrapper around DB-saving operations
+* `getId` - adapter to access database object ID (generated long)
+* `persist` - wrapper around DB-saving operations
