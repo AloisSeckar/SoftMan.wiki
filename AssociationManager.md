@@ -5,11 +5,11 @@
 * implemented as singleton to be referenced throughout the whole app
 
 ## Attributes
-* &#x1F7E2; `clock` - manager for working with dates (see [ClockManager](wiki/managers::ClockManager))
-* &#x1F7E2; `user` - manager for working with human player [1] (see [UserManager](wiki/managers::UserManager))
-* &#x1F7E2; `managedLeagues` - hash map of leagues managed throughout the association history (see [League](wiki/core::League))
-* &#x1F7E2; `registeredClubs` - hash map of all clubs ever registed in association  (see [Club](wiki/core::Club))
-* &#x1F7E2; `registeredPlayers` - hash map of all players ever registered in associationr (see [Player](wiki/core::Player))
+* &#x1F7E2; `clock` - manager for working with dates (see [ClockManager](../../wiki/managers::ClockManager))
+* &#x1F7E2; `user` - manager for working with human player [1] (see [UserManager](../../wiki/managers::UserManager))
+* &#x1F7E2; `managedLeagues` - hash map of leagues managed throughout the association history (see [League](../../wiki/core::League))
+* &#x1F7E2; `registeredClubs` - hash map of all clubs ever registed in association  (see [Club](../../wiki/core::Club))
+* &#x1F7E2; `registeredPlayers` - hash map of all players ever registered in associationr (see [Player](../../wiki/core::Player))
 
 ## Methods
 * &#x1F7E2; `reset` - resets all data to default (used mainly for unit tests)
