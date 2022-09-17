@@ -22,6 +22,8 @@ This wiki is currently used mainly for tracking down core concepts + implementat
 * &#x1F7E1; [Club](wiki/core::Club)
 * &#x1F7E1; [Player](wiki/core::Player)
 * &#x1F7E1; [Team](wiki/core::Team)
+* &#x1F7E1; [Match](wiki/core::Match)
 
 `elrh.softman.logic.managers`
 * &#x1F7E2; [ClockManager](wiki/managers::ClockManager)
+* &#x1F7E1; [UserManager](wiki/managers::UserManager)
