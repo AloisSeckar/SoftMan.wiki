@@ -12,6 +12,7 @@ This wiki is currently used mainly for tracking down core concepts + implementat
 #### Interfaces
 `elrh.softman.logic.interfaces`
 * &#x1F7E2; [IDatabaseEntity](wiki/interfaces::IDatabaseEntity)
+* &#x1F7E2; [IFocusListener](wiki/interfaces::IFocusListener)
 
 #### Classes
 `elrh.softman.logic`
