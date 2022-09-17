@@ -9,10 +9,11 @@
 * &#x1F7E2; `teams` - hashmap of teams participating in competitions (see [Team](wiki/core::Team))
 
 ## Methods
-* &#x1F7E2; `getId` - get value of clubId (database table ID)
+* &#x1F7E2; `getId` - get value of `clubInfo.clubId` (database table ID)
 * &#x1F7E2; `persist` - save values into database
-* &#x1F7E2; `getClubInfo`
-* &#x1F7E2; `getTeams`
+* &#x1F7E2; `getClubInfo` - lombok getter for `clubInfo` object
+* &#x1F7E2; `getTeams` - get a list of all teams
+* &#x1F7E2; `getTeamIds` - get a list of all team ids
 * &#x1F7E2; `isActive` - club has valid registration for current season
 * &#x1F7E2; `formTeam` - create new team at given level 
     * limited to 3 teams (A,B,C) per level
