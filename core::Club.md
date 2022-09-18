@@ -14,6 +14,7 @@
 * &#x1F7E2; `getClubInfo` - lombok getter for `clubInfo` object
 * &#x1F7E2; `getTeams` - get a list of all teams
 * &#x1F7E2; `getTeamIds` - get a list of all team ids
+* &#x1F7E2; `getTeamById` - get a team with given teamId or null, if no match
 * &#x1F7E2; `isActive` - club has valid registration for current season
 * &#x1F7E2; `formTeam` - create new team at given level 
     * limited to 3 teams (A,B,C) per level
