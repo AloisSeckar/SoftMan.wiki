@@ -11,8 +11,9 @@ This wiki is currently used mainly for tracking down core concepts + implementat
 ### Contents
 #### Interfaces
 `elrh.softman.logic.interfaces`
-* &#x1F7E2; [IDatabaseEntity](wiki/interfaces::IDatabaseEntity)
-* &#x1F7E2; [IFocusListener](wiki/interfaces::IFocusListener)
+* &#x1F7E2; [IDao](wiki/interfaces::IDao)
+* &#x1F7E2; [IFocusedClubListener](wiki/interfaces::IFocusedClubListener)
+* &#x1F7E2; [IFocusedTeamListener](wiki/interfaces::IFocusedTeamListener)
 
 #### Classes
 `elrh.softman.logic`
