@@ -3,12 +3,12 @@
 ## Descrption
 * class for handling common DB-related operations
 * generics are being used to aviod code repetition
-* [GameDBManager](wiki/db::GameDBManager) contains one instance for every managed ORM class
+* [GameDBManager](db::GameDBManager) contains one instance for every managed ORM class
 
 
 ## Attributes
 * `dao` - [OrmLite](https://ormlite.com/) `com.j256.ormlite.dao.Dao` interface bound to respective ORM class
-* `typeParameterClass` - name of the class supported in current instance (must extend [AbstractDBEntity](wiki/db::AbstractDBEntity))
+* `typeParameterClass` - name of the class supported in current instance (must extend [AbstractDBEntity](db::AbstractDBEntity))
 
 ## Methods
 * `getTypePameterClass` - lombok getter for `typeParameterClass`
