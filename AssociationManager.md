@@ -26,8 +26,9 @@
 * &#x1F535; `getDailyMatchesForUser` - list of all matches scheduled for current view date for player-controlled teams
 * &#x1F535; `getDailyMatchesForLeague` - list of all matches scheduled for current view date for given league
 * &#x1F535; `getRoundMatchesForLeague` - list of all games scheduled in given legue for given round
-* &#x1F535; `nextDay` - auto-sim all unfinished matches (if confirmed) and advances the world one day ahead
-* &#x1F535; `isTodayMatch` - check if given match is to be played "today"
+* &#x1F5E2; `isTodayMatch` - check if given match is to be played "today"
+* &#x1F5E2; `nextDay` - auto-sim all unfinished matches and advances the world one day ahead
+* &#x1F5E2; `simulateUntil` - auto-sim all matches and advances the world to the given date
 
 [1] "human player" is adressed as "user" in order not be confused with "player" object instances
 
