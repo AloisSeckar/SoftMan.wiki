@@ -5,6 +5,7 @@
 * generics are being used to aviod code repetition
 * [GameDBManager](wiki/db::GameDBManager) contains one instance for every managed ORM class
 
+
 ## Interface methods
 * `getTypePameterClass` - get name of the class supported in current instance (must extend [AbstractDBEntity](wiki/db::AbstractDBEntity))
 * `init` - prepare the actual database table iside given DB `conn` using [OrmLite](https://ormlite.com/) service classes. If `dropExisting == true`, existing DB table will be dropped and rewritten.
