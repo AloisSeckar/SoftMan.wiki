@@ -9,6 +9,7 @@
 * &#x1F7E2; `user` - manager for working with human player [1] (see [UserManager](../wiki/managers::UserManager))
 * &#x1F7E2; `managedLeagues` - hash map of leagues managed throughout the association history (see [League](../wiki/core::League))
 * &#x1F7E2; `registeredClubs` - hash map of all clubs ever registed in association  (see [Club](../wiki/core::Club))
+* &#x1F7E2; `registeredTeams` - hash map of all teams registed in association for current year (see [Team](../wiki/core::Team))
 * &#x1F7E2; `registeredPlayers` - hash map of all players ever registered in associationr (see [Player](../wiki/core::Player))
 
 ## Methods
@@ -19,6 +20,7 @@
 * &#x1F7E2; `getClubs` - get list of clubs (active only or all)
 * &#x1F7E2; `getClubById` - find club by ID
 * &#x1F7E2; `registerClub` - register new club or renew club registration for current season
+* &#x1F7E2; `getTeamById` - find team by ID
 * &#x1F7E2; `getPlayers` - get list of player (active only or all)
 * &#x1F7E2; `getPlayerById` - find player by ID
 * &#x1F7E2; `registerPlayer` - register new player or renew player registration for current season
