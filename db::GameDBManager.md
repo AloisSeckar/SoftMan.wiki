@@ -13,6 +13,7 @@
 * `setConnection` - initiate the `conn` object and all managers from `daoList`
 * `saveObject` - find suitable manager from `daoList` based on given `objectClass` and try to perform `persist` operation on given `object`
 * `getObjectById` - find suitable manager from `daoList` based on given `objectClass` and try to retrieve DB object by given `objectId`
+* `getObjectsByQuery` - find suitable manager from `daoList` based on given `objectClass` and try to retrieve a list of DB objects filtered by given `column` containing given `value `
 * `closeConnection` - correctly perform close operation on the `conn` object
 
 ## TODO
