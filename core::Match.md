@@ -12,10 +12,10 @@
 
 ## Methods
 * &#x1F7E2; `getId` - get value of matchID (database table ID)
-* &#x1F535; `printPlayByPlay`
-* &#x1F535; `isScheduled`
-* &#x1F535; `isActive`
-* &#x1F535; `isFinished`
+* &#x1F7E2; `printPlayByPlay`
+* &#x1F7E2; `isScheduled`
+* &#x1F7E2; `isActive`
+* &#x1F7E2; `isFinished`
 * &#x1F535; `belongsToLeagueAndDate`
 * &#x1F535; `belongsToLeagueAndRound`
 * &#x1F535; `getMatchDetail` - either get match by given `matchId` from AssociationManager inner memory (see [AssociationManager - getMatchById](wiki/AssociationManager)) or load all the information from DB
