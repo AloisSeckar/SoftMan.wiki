@@ -20,6 +20,8 @@
 * &#x1F7E2; `getMatchesForDay` - get all matches scheduled for given day
 * &#x1F7E2; `getMatchesForRound` - get all matches scheduled for given round
 * &#x1F535; `saveMatch` - save given match into DB and include it into league standings
+* &#x1F7E2; `getAdvancingTeams` - return ID of currently 1st and 2nd team in league standings
+* &#x1F7E2; `getRelegatedTeams` - return ID of two currently last teams in league standings
 
 ## TODOs
 * &#x1F534; Only allow registering teams before league become active
