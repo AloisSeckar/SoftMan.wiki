@@ -5,7 +5,7 @@
 * implements [IDatabaseEntity](wiki/interfaces::IDatabaseEntity)
 
 ## Attributes
-* &#x1F7E2; `leagueInfo` - basic info about the league (ID, name, level, year, initial match ID)
+* &#x1F7E2; `leagueInfo` - basic info about the league (ID, leagueAboveId, leagueBelowId, leagueName, level, year, initial match ID)
 * &#x1F7E2; `teams` - array of teams participating in the league (see [Team](wiki/core::Team))
 * &#x1F7E2; `matches` - hashmap of all scheduled matches (see [Match](wiki/core::Match))
 * &#x1F7E2; `standings` - array of current team standings in the league
