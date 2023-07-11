@@ -22,3 +22,5 @@
 * &#x1F7E2; Get attributes
 * &#x1F535; `isActive` - player has valid registration for current season
 * &#x1F535; `register` - register player for current season
+* &#x1F7E2; `increaseFatigue` - based on given activity and player's endurance, it adds some amount of fatigue to player
+* &#x1F7E2; `decreaseFatigue` - based on player's recovery, it removes some amount of fatigue to player (or set it to 0)
